@@ -1,0 +1,8 @@
+{
+  "id": "sku_006",
+  "name": "Speedster Flat",
+  "price_sgd": 99,
+  "specs": { "weight_g": 180, "drop_mm": 0, "upper": "mesh", "style": "minimalist" },
+  "description": "A minimalist flat for speed workouts and short-distance racing.",
+  "edit_log": []
+}

@@ -1,0 +1,15 @@
+# Root requirements.txt per build.md section 2 (Env).
+# Currently covers agents/search/ only — append here as other modules
+# (personas, red, blue, dashboard-backend) land their own deps.
+
+# agents/search
+numpy
+pydantic>=2
+fastapi
+uvicorn
+pytest
+
+# agents/blue
+pyyaml
+openai
+python-dotenv

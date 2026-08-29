@@ -1,0 +1,16 @@
+# config.yaml — build.md section 2 "Config: single config.yaml... One
+# place for model names, counts, thresholds" and section 9 "Config in
+# config.yaml, secrets in .env... Pin model names in config."
+
+blue:
+  drafter: openai             # "openai" (real calls via OPEN_AI_API_KEY in .env) | "mechanical" (offline, deterministic)
+  model: gpt-4o-mini          # pinned — confirm this is current/available on your account before relying on it
+  reindex:
+    server_url: "http://127.0.0.1:8000"
+    timeout_seconds: 1.5
+
+red:
+  query_generator: openai     # "openai" (real calls) | "mechanical" (offline, deterministic template)
+  classifier: openai          # "openai" (real calls) | "mechanical" (offline, keyword-heuristic)
+  model: gpt-4o-mini          # pinned — same account/model as blue, kept separate in case they diverge later
+  search_k: 5                 # how many results RED asks search() for per query

@@ -1,0 +1,13 @@
+{
+  "id": "var_004",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "Just need something functional for casual jogging, student budget.",
+  "hard_constraints": ["budget <= 100 SGD"],
+  "soft_preferences": [],
+  "trade_offs_unresolved": [],
+  "context": ["university student", "jogs twice a week"],
+  "stress_axis": "low_budget"
+}

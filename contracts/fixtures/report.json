@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-08-29T12:00:00Z",
+  "phase": "before",
+  "intent_clusters": [
+    { "label": "humidity / breathability", "count": 6, "example_queries": ["breathability in humid weather"] },
+    { "label": "arch support / plantar fasciitis", "count": 4, "example_queries": ["arch support for plantar fasciitis"] },
+    { "label": "wet-weather durability", "count": 3, "example_queries": ["certified for monsoon-grade drainage"] },
+    { "label": "cushioned long-distance walking", "count": 2, "example_queries": ["maximum cushioning for long walks"] }
+  ],
+  "never_surfaced": [
+    { "product_id": "sku_001", "missed_intents": ["humidity / breathability"] },
+    { "product_id": "sku_002", "missed_intents": ["arch support / plantar fasciitis"] },
+    { "product_id": "sku_005", "missed_intents": ["wet-weather durability"] },
+    { "product_id": "sku_006", "missed_intents": ["cushioned long-distance walking"] }
+  ],
+  "surfaced_but_lost": [],
+  "gaps": [
+    {
+      "id": "gap_001",
+      "product_id": "sku_001",
+      "intent": "humidity / breathability",
+      "class": "derivable",
+      "supporting_specs": ["upper: engineered mesh"]
+    },
+    {
+      "id": "gap_002",
+      "product_id": "sku_002",
+      "intent": "arch support for plantar fasciitis",
+      "class": "derivable",
+      "supporting_specs": ["arch_support: high"]
+    },
+    {
+      "id": "gap_003",
+      "product_id": "sku_005",
+      "intent": "certified for monsoon-grade drainage",
+      "class": "evidence_required",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_004",
+      "product_id": "sku_006",
+      "intent": "maximum cushioning for long walks",
+      "class": "not_applicable",
+      "supporting_specs": []
+    }
+  ]
+}

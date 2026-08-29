@@ -1,0 +1,8 @@
+{
+  "id": "sku_002",
+  "name": "City Cruiser",
+  "price_sgd": 129,
+  "specs": { "weight_g": 260, "drop_mm": 8, "upper": "knit", "cushioning": "high" },
+  "description": "An everyday sneaker for casual walking and light jogging in the city.",
+  "edit_log": []
+}

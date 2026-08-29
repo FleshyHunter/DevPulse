@@ -1,0 +1,13 @@
+{
+  "id": "var_005",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "First time buying running shoes, not sure what any of the technical terms mean, mostly worried about hurting myself.",
+  "hard_constraints": ["budget <= 150 SGD"],
+  "soft_preferences": ["wants reassurance about injury prevention"],
+  "trade_offs_unresolved": [],
+  "context": ["complete beginner", "no prior running shoe experience"],
+  "stress_axis": "novice_shopper"
+}

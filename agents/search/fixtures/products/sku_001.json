@@ -1,0 +1,8 @@
+{
+  "id": "sku_001",
+  "name": "Trail Runner Lite",
+  "price_sgd": 189,
+  "specs": { "weight_g": 210, "drop_mm": 6, "upper": "engineered mesh" },
+  "description": "A lightweight trail shoe built for long runs.",
+  "edit_log": []
+}

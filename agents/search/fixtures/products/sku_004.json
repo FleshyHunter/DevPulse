@@ -1,0 +1,8 @@
+{
+  "id": "sku_004",
+  "name": "Cushion Max",
+  "price_sgd": 159,
+  "specs": { "weight_g": 310, "drop_mm": 10, "upper": "mesh", "arch_support": "high" },
+  "description": "Maximum cushioning for high-mileage training and joint protection.",
+  "edit_log": []
+}

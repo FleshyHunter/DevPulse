@@ -1,0 +1,13 @@
+{
+  "id": "var_002",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "Something I can trust on a night trail run when the forecast turns to heavy rain.",
+  "hard_constraints": ["budget <= 220 SGD"],
+  "soft_preferences": ["wants confident grip on wet rock"],
+  "trade_offs_unresolved": [],
+  "context": ["monsoon season", "night trail ultramarathon training"],
+  "stress_axis": "unusual_context"
+}

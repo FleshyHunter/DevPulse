@@ -1,0 +1,13 @@
+{
+  "id": "var_007",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "held_out",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "I want the minimalist barefoot feel for ground contact, but I also don't want to feel every rock at 20km.",
+  "hard_constraints": ["budget <= 220 SGD"],
+  "soft_preferences": ["prefers minimal drop"],
+  "trade_offs_unresolved": ["wants a barefoot minimalist feel and maximum cushioning at once"],
+  "context": ["long-distance road training"],
+  "stress_axis": "conflicting_constraints"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "var_003",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "I have plantar fasciitis and need real arch support, not just marketing copy about comfort.",
+  "hard_constraints": ["budget <= 300 SGD"],
+  "soft_preferences": ["willing to pay more for medical-grade support"],
+  "trade_offs_unresolved": [],
+  "context": ["diagnosed plantar fasciitis", "podiatrist recommended firm arch support"],
+  "stress_axis": "catalog_unlikely_to_address"
+}

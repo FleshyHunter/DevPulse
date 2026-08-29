@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-08-29T14:29:44.301869+00:00",
+  "phase": "before",
+  "intent_clusters": [
+    {
+      "label": "lightweight running shoes for humid climate",
+      "count": 1,
+      "example_queries": [
+        "lightweight cushioned running shoes under 180 SGD for humid climate"
+      ]
+    },
+    {
+      "label": "night trail running gear for heavy rain",
+      "count": 1,
+      "example_queries": [
+        "gear for night trail running in heavy rain under 220 SGD with good grip"
+      ]
+    },
+    {
+      "label": "arch support for plantar fasciitis",
+      "count": 1,
+      "example_queries": [
+        "arch support shoes for plantar fasciitis under 300 SGD"
+      ]
+    },
+    {
+      "label": "functional jogging gear",
+      "count": 1,
+      "example_queries": [
+        "functional jogging gear under 100 SGD"
+      ]
+    },
+    {
+      "label": "comfortable running shoes for injury prevention",
+      "count": 1,
+      "example_queries": [
+        "comfortable running shoes for beginners under 150 SGD that help prevent injuries"
+      ]
+    },
+    {
+      "label": "stylish running gear in non-bright colors",
+      "count": 1,
+      "example_queries": [
+        "stylish running gear under 200 SGD non-bright colors"
+      ]
+    }
+  ],
+  "never_surfaced": [
+    {
+      "product_id": "sku_003",
+      "missed_intents": [
+        "lightweight running shoes for humid climate",
+        "night trail running gear for heavy rain",
+        "arch support for plantar fasciitis",
+        "functional jogging gear",
+        "comfortable running shoes for injury prevention",
+        "stylish running gear in non-bright colors"
+      ]
+    },
+    {
+      "product_id": "sku_004",
+      "missed_intents": [
+        "lightweight running shoes for humid climate",
+        "night trail running gear for heavy rain",
+        "arch support for plantar fasciitis",
+        "functional jogging gear",
+        "comfortable running shoes for injury prevention",
+        "stylish running gear in non-bright colors"
+      ]
+    },
+    {
+      "product_id": "sku_006",
+      "missed_intents": [
+        "lightweight running shoes for humid climate",
+        "night trail running gear for heavy rain",
+        "arch support for plantar fasciitis",
+        "functional jogging gear",
+        "comfortable running shoes for injury prevention",
+        "stylish running gear in non-bright colors"
+      ]
+    }
+  ],
+  "surfaced_but_lost": [
+    {
+      "product_id": "sku_001",
+      "lost_to": "sku_005",
+      "winner_said": "Rugged trail shoe with aggressive grip for muddy, wet terrain."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "gap_001",
+      "product_id": "sku_003",
+      "intent": "lightweight running shoes for humid climate",
+      "class_": "derivable",
+      "supporting_specs": [
+        "weight_g: 195",
+        "drop_mm: 4",
+        "upper: mesh"
+      ]
+    },
+    {
+      "id": "gap_002",
+      "product_id": "sku_004",
+      "intent": "lightweight running shoes for humid climate",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_003",
+      "product_id": "sku_006",
+      "intent": "lightweight running shoes for humid climate",
+      "class_": "derivable",
+      "supporting_specs": [
+        "weight_g: 180",
+        "drop_mm: 0",
+        "upper: mesh"
+      ]
+    },
+    {
+      "id": "gap_004",
+      "product_id": "sku_003",
+      "intent": "night trail running gear for heavy rain",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_005",
+      "product_id": "sku_004",
+      "intent": "night trail running gear for heavy rain",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_006",
+      "product_id": "sku_006",
+      "intent": "night trail running gear for heavy rain",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_007",
+      "product_id": "sku_003",
+      "intent": "arch support for plantar fasciitis",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_008",
+      "product_id": "sku_004",
+      "intent": "arch support for plantar fasciitis",
+      "class_": "derivable",
+      "supporting_specs": [
+        "arch_support: high"
+      ]
+    },
+    {
+      "id": "gap_009",
+      "product_id": "sku_006",
+      "intent": "arch support for plantar fasciitis",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_010",
+      "product_id": "sku_003",
+      "intent": "functional jogging gear",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_011",
+      "product_id": "sku_004",
+      "intent": "functional jogging gear",
+      "class_": "derivable",
+      "supporting_specs": [
+        "weight_g: 310",
+        "drop_mm: 10",
+        "upper: mesh",
+        "arch_support: high"
+      ]
+    },
+    {
+      "id": "gap_012",
+      "product_id": "sku_006",
+      "intent": "functional jogging gear",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_013",
+      "product_id": "sku_003",
+      "intent": "comfortable running shoes for injury prevention",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_014",
+      "product_id": "sku_004",
+      "intent": "comfortable running shoes for injury prevention",
+      "class_": "derivable",
+      "supporting_specs": [
+        "drop_mm: 10",
+        "arch_support: high"
+      ]
+    },
+    {
+      "id": "gap_015",
+      "product_id": "sku_006",
+      "intent": "comfortable running shoes for injury prevention",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_016",
+      "product_id": "sku_003",
+      "intent": "stylish running gear in non-bright colors",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_017",
+      "product_id": "sku_004",
+      "intent": "stylish running gear in non-bright colors",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    },
+    {
+      "id": "gap_018",
+      "product_id": "sku_006",
+      "intent": "stylish running gear in non-bright colors",
+      "class_": "not_applicable",
+      "supporting_specs": []
+    }
+  ]
+}

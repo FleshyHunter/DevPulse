@@ -1,0 +1,11 @@
+{
+  "persona_id": "var_017",
+  "set": "seen",
+  "phase": "before",
+  "query": "breathable running shoe for humid weather under 200 sgd",
+  "returned": ["sku_002", "sku_003"],
+  "never_returned": ["sku_001", "sku_005", "sku_006"],
+  "constraint_matches": { "sku_002": true, "sku_003": false },
+  "chosen": "sku_002",
+  "run": 1
+}

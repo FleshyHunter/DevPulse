@@ -1,0 +1,13 @@
+{
+  "id": "var_017",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "A daily running shoe for humid outdoor training.",
+  "hard_constraints": ["budget <= 200 SGD"],
+  "soft_preferences": ["prefers lighter", "dislikes bright colours"],
+  "trade_offs_unresolved": ["wants cushioning and low weight"],
+  "context": ["humid climate", "training for half marathon"],
+  "stress_axis": "conflicting_constraints"
+}

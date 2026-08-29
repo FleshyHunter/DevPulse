@@ -1,0 +1,8 @@
+{
+  "id": "sku_003",
+  "name": "Marathon Pro",
+  "price_sgd": 219,
+  "specs": { "weight_g": 195, "drop_mm": 4, "upper": "mesh", "plate": "carbon" },
+  "description": "Race-day shoe for competitive marathon runners chasing a personal best.",
+  "edit_log": []
+}

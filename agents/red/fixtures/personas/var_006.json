@@ -1,0 +1,13 @@
+{
+  "id": "var_006",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "Want something that looks good for my running club's weekend meetups, performance is a nice-to-have.",
+  "hard_constraints": ["budget <= 200 SGD"],
+  "soft_preferences": ["style matters more than specs", "dislikes bright colours"],
+  "trade_offs_unresolved": [],
+  "context": ["joined a social running club", "posts about runs online"],
+  "stress_axis": "style_led_opening_move"
+}

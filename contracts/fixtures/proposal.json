@@ -1,0 +1,10 @@
+{
+  "id": "prop_001",
+  "gap_id": "gap_001",
+  "product_id": "sku_001",
+  "action": "edit",
+  "new_text": "Built with an engineered mesh upper for breathability.",
+  "derived_from": ["upper: engineered mesh"],
+  "request": null,
+  "status": "pending"
+}

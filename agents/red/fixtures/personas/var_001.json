@@ -1,0 +1,13 @@
+{
+  "id": "var_001",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "seen",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "A running shoe I can train in several times a week without my feet overheating.",
+  "hard_constraints": ["budget <= 180 SGD"],
+  "soft_preferences": ["prefers lighter", "wants cushioning"],
+  "trade_offs_unresolved": ["wants cushioning and low weight at the same time"],
+  "context": ["humid climate", "trains outdoors most evenings"],
+  "stress_axis": "conflicting_constraints"
+}

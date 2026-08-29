@@ -1,0 +1,13 @@
+{
+  "id": "var_008",
+  "seed_id": "seed_01",
+  "origin": "variant",
+  "set": "held_out",
+  "frozen_at": "2026-08-29T12:00:00Z",
+  "stated_need": "My race is tomorrow morning and I need something reliable today, no time to break anything in.",
+  "hard_constraints": [],
+  "soft_preferences": ["wants proven, race-ready gear"],
+  "trade_offs_unresolved": [],
+  "context": ["race is in less than 24 hours", "no time to test new gear"],
+  "stress_axis": "urgency"
+}
